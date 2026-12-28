@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Andrew Lu | Student developer</title>
-<meta name="description" content="Games, software and AI tools built by Andrew Lu, a student developer near Philadelphia.">
+<title>Andrew Lu | Software projects</title>
+<meta name="description" content="Software projects by Andrew Lu, a high school junior near Philadelphia interested in software development.">
 <link rel="canonical" href="https://andrew17039.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="Andrew Lu | Student developer">
-<meta property="og:description" content="Selected projects: games, software and AI tools.">
+<meta property="og:title" content="Andrew Lu | Software projects">
+<meta property="og:description" content="Software projects by Andrew Lu, a high school junior near Philadelphia interested in software development.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://andrew17039.github.io/">
 <meta property="og:image" content="https://andrew17039.github.io/img/palace.jpg">
@@ -15,173 +15,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
 <style>
-:root{color-scheme:light;--ink:#12141a;--dim:#565c69;--line:#e3e5ea;--soft:#f3f4f7;--blue:#1c4fd8}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+:root{color-scheme:light;--ink:#12141a;--dim:#525866;--line:#e0e3e9;--soft:#f3f4f7;--blue:#1c4fd8}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px;-webkit-text-size-adjust:100%}
 body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
-.w{max-width:1120px;margin:auto;padding-inline:20px}
-h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}h1,h2,h3{line-height:1.12;letter-spacing:-.02em;font-weight:700;text-wrap:balance}
-h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(25px,3.2vw,36px)}h3{font-size:clamp(21px,2.2vw,26px)}
-p{color:var(--dim);max-width:62ch}b{color:var(--ink);font-weight:600}
-img,video{display:block;width:100%;height:auto}a{color:var(--blue);font-weight:600;text-underline-offset:3px}
+.w{max-width:1120px;margin:auto;padding-inline:20px}h1,h2,h3,h4,p,ul,dl,dd,figure{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em;font-weight:700;text-wrap:balance}h1{font-size:clamp(31px,4.6vw,50px)}h2{font-size:clamp(25px,3.1vw,35px)}h3{font-size:clamp(21px,2.2vw,27px)}h4{font-size:15px;font-weight:700;color:var(--blue);margin-bottom:4px}
+p{color:var(--dim);max-width:64ch}b{color:var(--ink);font-weight:600}img{display:block;width:100%;height:auto}a{color:var(--blue);font-weight:600}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
-.tag{display:inline-block;background:var(--soft);border-radius:99px;padding:4px 11px;font-size:13px;font-weight:600;color:#434956;margin-bottom:14px}
-.card{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff}.in{padding:24px 20px}
-.in>p+p{margin-top:12px}.in>h3+p{margin-top:10px}
-@media(min-width:800px){.in{padding:36px}.w{padding-inline:32px}body{font-size:17px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
+.tag{display:inline-block;background:var(--soft);border-radius:99px;padding:4px 11px;font-size:13px;font-weight:600;color:#434956;margin-bottom:12px}
+header{border-bottom:1px solid var(--line);background:#fff}header .w{display:flex;align-items:center;gap:4px;height:60px}header b{margin-right:auto;font-size:18px;font-weight:700}header a{color:var(--ink);text-decoration:none;font-size:15px;padding:12px 9px}header a:last-child{padding-right:0}
+.hero{padding-block:48px 44px;text-align:center}.hero p{font-size:clamp(17px,1.9vw,20px);margin:16px auto 0;max-width:36em}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}.chips li{border:1px solid #cdd2dc;border-radius:7px;padding:4px 10px;font-size:14px;font-weight:500}
+.nums{display:flex;flex-wrap:wrap;gap:14px 34px}.nums dt{font-size:26px;line-height:1.15;font-weight:700;letter-spacing:-.02em}.nums dd{font-size:14px;color:var(--dim)}
+.sec{padding-top:64px}.more{display:grid;gap:16px;margin-top:20px}.more article{border:1px solid var(--line);border-radius:16px;padding:22px 20px}.more h3{font-size:20px;margin-bottom:10px}.more p{font-size:15.500px;margin-top:7px}
+.rec{margin-top:16px;border-top:1px solid var(--line)}.rec li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;padding:13px 0;border-bottom:1px solid var(--line)}.rec span{color:var(--dim)}
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:8px}.maps img{aspect-ratio:16/9;object-fit:cover;border-radius:10px}
+.end{background:var(--blue);color:#fff;text-align:center;padding-block:56px;margin-top:64px}.end p{color:#e4ebff;margin:12px auto 20px}.btn{display:inline-block;padding:12px 22px;border-radius:99px;background:#fff;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+@media(min-width:800px){body{font-size:17px}.w{padding-inline:32px}.hero{padding-block:76px 64px}.more{grid-template-columns:repeat(2,1fr);gap:20px}.more article{padding:28px}.more .story{grid-column:1/-1;display:grid;grid-template-columns:240px 1fr;gap:32px}.more .story p{font-size:17px}.more .story p+p{margin-top:14px}.sec{padding-top:96px}.end{margin-top:96px;padding-block:84px}.maps{grid-template-columns:repeat(4,1fr);gap:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}.top{background:#12141a;padding-block:40px 36px;margin-bottom:56px}.top h1,.top dd{color:#fff}.top p{color:#c6cbd6;margin-top:14px}.tech{margin-top:28px;border-top:1px solid #3a404d}.tech div{padding:10px 0;border-bottom:1px solid #3a404d}.tech dt{font-size:14px;color:#a9b0be}.tech dd{font-weight:500}
+.row{border-top:2px solid var(--ink);padding:22px 0 40px;margin-top:22px}.row>.maps{margin-top:20px}.row .side img{border-radius:10px;border:1px solid var(--line);margin:14px 0 16px;aspect-ratio:16/10;object-fit:cover;object-position:top left}.spec{margin-top:18px}.spec div{padding:13px 0;border-top:1px solid var(--line)}.spec dt{font-weight:700;color:var(--blue);font-size:15px}.spec dd{color:#3c4250;max-width:62ch}
+@media(min-width:800px){.top{padding-block:72px;margin-bottom:88px}.top .w{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:center}.tech{margin:0}.row{display:grid;grid-template-columns:360px 1fr;gap:52px;padding:32px 0 60px}.spec{margin:0}.spec div{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:17px 0}.spec div:first-child{border:0;padding-top:4px}.row>.maps{grid-column:1/-1;margin-top:0}}</style>
 </head>
 <body>
-<style>
-header{position:sticky;top:0;z-index:5;background:#fffffff2;border-bottom:1px solid var(--line)}
-header .w{display:flex;align-items:center;gap:4px;height:60px}header b{margin-right:auto;font-size:18px;font-weight:700}
-header a{color:var(--ink);text-decoration:none;font-size:15px;padding:12px 9px}header a:last-child{padding-right:0}
-.hero{text-align:center;padding-block:52px 36px}.hero p{font-size:clamp(17px,2vw,20px);margin:16px auto 0;max-width:34em}
-.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:24px}
-.btn{display:inline-block;padding:12px 22px;border-radius:99px;border:1px solid #c9cdd6;color:var(--ink);text-decoration:none;font-size:16px}.btn.k{background:var(--ink);border-color:var(--ink);color:#fff}
-.show{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.show img{border-radius:12px;object-fit:cover;height:100%}
-.show :nth-child(1){grid-column:span 6;aspect-ratio:16/9}.show :nth-child(n+2){grid-column:span 3;aspect-ratio:4/3}.show .top{object-position:top left;border:1px solid var(--line)}
-@media(min-width:800px){.hero{padding-block:84px 52px}.show{gap:14px;grid-template-rows:1fr 1fr}.show img{border-radius:18px}.show :nth-child(1){grid-column:1/5;grid-row:1/3;aspect-ratio:auto}.show :nth-child(2){grid-column:5/7}.show :nth-child(3){grid-column:5/7}.show :nth-child(n+4){grid-column:span 3;aspect-ratio:16/9}.show{grid-template-rows:auto auto auto}}
-</style>
-<header><div class="w"><b>Andrew Lu</b><a href="#work">Work</a><a href="#business">Business</a><a href="#contact">Contact</a></div></header>
-<main>
-<section class="w hero">
-<h1>Student developer building games, software and AI tools</h1>
-<p>I'm Andrew Lu, a high school student near Philadelphia. This is a selection of my projects and the impact they've had.</p>
-<div class="btns"><a class="btn k" href="#work">View my work</a><a class="btn" href="#contact">Contact me</a></div>
-</section>
-<div class="w show">
-<img src="img/palace.jpg" alt="Palace square in Ragdoll Assassin, with a temple, fountain and red trees">
-<img class="top" src="img/app-home.jpg" alt="Home screen of the practice test app">
-<img src="img/arcane.jpg" alt="Purple crystal effect made with VFX Creator">
-<img src="img/moon.jpg" alt="Roblox character falling in front of a full moon, made with VFX Creator">
-<img class="top" src="img/workflow.jpg" alt="Workflow Manager showing several projects at once">
-</div>
-
-<style>
-#work{padding-top:72px}#work>h2{margin-bottom:22px}
-.imp{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 16px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
-.imp dt{font-size:24px;line-height:1.15;font-weight:700;letter-spacing:-.02em}.imp dd{font-size:14px;line-height:1.4;color:var(--dim);margin-top:3px}
-.app{background:#dfe7fb;padding:20px 20px 0;display:grid;grid-template-columns:1fr;gap:14px}
-.app img{border-radius:10px 10px 0 0;box-shadow:0 6px 28px #1b357a2e}.app .ph{display:none}.adv{margin-top:22px}.adv img{border:1px solid var(--line);border-radius:12px}.adv figcaption{font-size:14px;color:var(--dim);margin-top:8px}
-.app figcaption{font-size:13px;color:#3c4866;padding-bottom:10px}
-@media(min-width:800px){#work{padding-top:112px}.imp{grid-template-columns:repeat(4,1fr)}.imp dt{font-size:30px}.app{grid-template-columns:1fr 200px;gap:24px;padding:40px 40px 0;align-items:end}.app .ph{display:block;border-radius:22px 22px 0 0;height:440px;object-fit:cover;object-position:top}.app figcaption{grid-column:1/-1;margin-top:-14px}}
-</style>
-<section id="work" class="w">
-<h2>Selected work</h2>
-<article class="card">
-<figure class="app"><img src="img/app-home.jpg" alt="Student home: missed questions to review, a countdown, a streak and an average score"><img class="ph" src="img/app-phone.jpg" alt="The same app on a phone"><figcaption>Shown with demo accounts</figcaption></figure>
-<div class="in">
-<span class="tag">Live, rolling out</span>
-<h3>Practice testing app for a 500-member chapter</h3>
-<p>My co-founder and I built this for our school's business competition chapter. Students take full practice exams, and the app turns the questions they miss into short review quizzes. Advisors can track readiness and see which topics need work.</p>
-<p>Our advisors approved a rollout to every member, along with a new leadership role for the two of us to run it.</p>
-<figure class="adv"><img src="img/app-chapter.jpg" alt="Advisor dashboard: members, approvals, who is behind, average score and weak topics"><figcaption>What advisors see</figcaption></figure>
-<dl class="imp">
-<div><dt>500+</dt><dd>students in the rollout</dd></div>
-<div><dt>New role</dt><dd>Director of Testing, approved and being set up</dd></div>
-<div><dt>50</dt><dd>chapter boards surveyed to make the case for it</dd></div>
-<div><dt>Free</dt><dd>for our chapter</dd></div>
-</dl>
-</div>
-</article>
-
-<style>
-.game{margin-top:22px;background:#12141a;border:0;color:#fff}.game p{color:#c3c8d2}.game b{color:#fff}.game .tag{background:#2b2f39;color:#e9ebf0}
-.game .imp{border-color:#343945}.game dd{color:#b3b9c5}
-.maps{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 20px;scrollbar-width:thin;scrollbar-color:#565d6c transparent}
-.maps figure{flex:0 0 82%;scroll-snap-align:center}.maps img{border-radius:12px;aspect-ratio:16/9;object-fit:cover}.maps figcaption{font-size:14px;color:#c3c8d2;padding:8px 2px}
-@media(min-width:800px){.game{margin-top:28px}.maps{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;padding:0 36px 32px;overflow:visible}}
-</style>
-<article class="card game">
-<img src="img/play.jpg" alt="Gameplay: walking toward a gate in the snow, with targets, minimap and weapons on screen">
-<div class="in">
-<span class="tag">Roblox game, in development</span>
-<h3>Ragdoll Assassin</h3>
-<p>A multiplayer stealth game I'm developing with my studio. Players plan and complete missions together, while guards react to what they see and hear and characters fall with real physics.</p>
-<dl class="imp">
-<div><dt>4 worlds</dt><dd>bank, palace, Japanese village and island base</dd></div>
-<div><dt>~100,000</dt><dd>lines of code</dd></div>
-<div><dt>3</dt><dd>people on the team</dd></div>
-<div><dt>Co-op</dt><dd>with a shared base between missions</dd></div>
-</dl>
-</div>
-<div class="maps" tabindex="0" role="group" aria-label="Pictures of the maps">
-<figure><img src="img/bank.jpg" alt="Bank hall with chandeliers and tall windows"><figcaption>The bank</figcaption></figure>
-<figure><img src="img/vault.jpg" alt="Round vault crossed by green lasers"><figcaption>The laser vault</figcaption></figure>
-<figure><img src="img/japan.jpg" alt="Red bridge in a snowy village at sunrise"><figcaption>The village</figcaption></figure>
-<figure><img src="img/island.jpg" alt="Tropical island with huts and a seaplane"><figcaption>The island base</figcaption></figure>
-</div>
-</article>
-</section>
-
-<style>
-#business{margin-top:72px;background:var(--soft);padding-block:56px}#business .lead{margin:12px 0 26px}
-.biz .store{background:#16161b;padding:14px 14px 0}.biz .store img{border-radius:10px 10px 0 0}.biz .store figcaption{color:#b9bcc6;font-size:14px;padding:10px 4px 12px;background:#16161b}
-.run{list-style:none;display:grid;gap:18px;margin-top:22px}.run li{border-top:1px solid var(--line);padding-top:14px}.run b{display:block;font-size:18px}.run span{color:var(--dim);font-size:16px}
-.prod{display:grid;gap:18px;margin-top:18px}.prod img{aspect-ratio:16/9;object-fit:cover}.prod div{padding:16px 20px 20px}.prod p{font-size:16px;margin-top:5px}.prod h3{font-size:20px}
-@media(min-width:800px){#business{margin-top:112px;padding-block:96px}.biz .store{padding:28px 28px 0}.run{grid-template-columns:1fr 1fr;gap:22px 40px;margin-top:28px}.prod{grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}}
-</style>
-<section id="business"><div class="w">
-<h2>Skill Central, my online business</h2>
-<p class="lead">I founded and run Skill Central, a community and store for game developers. We make AI skills, which are files that teach an AI to do one job well, and sell them as digital products. Each one is trained on strong real examples and tested before release.</p>
-<article class="card biz">
-<figure class="store"><img src="img/store.jpg" alt="Skill Central store: a list of products with prices beside the community channels"><figcaption>Store layout I designed</figcaption></figure>
-<div class="in">
-<span class="tag">Founder</span>
-<h3>What I manage</h3>
-<ul class="run">
-<li><b>Products and pricing</b><span>I plan the lineup, set prices and bundles, and choose what to give away free to bring people in.</span></li>
-<li><b>Marketing</b><span>I publish demo videos, share previews of new work, and collect customer reviews to build trust.</span></li>
-<li><b>Community</b><span>I set the rules, verify new members, filter spam and scams, and keep channels easy to follow.</span></li>
-<li><b>Customer support</b><span>I work with each buyer directly, from first question to payment and delivery, then send free updates as the products improve.</span></li>
-</ul>
-<dl class="imp">
-<div><dt>900+</dt><dd>community members</dd></div>
-<div><dt>5</dt><dd>paid products in the lineup</dd></div>
-<div><dt>1 to 1</dt><dd>service on every order</dd></div>
-<div><dt>Free</dt><dd>updates for every customer</dd></div>
-</dl>
-</div>
-</article>
-<div class="prod">
-<article class="card"><img src="img/fire.jpg" alt="Fire and crystal effect"><div><h3>VFX Creator</h3><p>Finished effect scenes from a description. Made with a friend.</p></div></article>
-<article class="card"><img src="img/combat.jpg" alt="Sword swing landing"><div><h3>3-in-1 Combat Bundle</h3><p>Movement, combos and effects that work together.</p></div></article>
-<article class="card"><img src="img/garden.jpg" alt="Snowy garden with a red bridge"><div><h3>Map Builder</h3><p>Full game maps from an idea or a picture.</p></div></article>
-</div>
-</div></section>
-
-<style>
-#more{padding-block:72px 0}.flow{display:grid}.flow img{aspect-ratio:16/9;object-fit:cover;object-position:top}
-.three{display:grid;gap:18px;margin-top:18px}.three .in{padding:22px 20px}.three p{font-size:16px}
-@media(min-width:800px){#more{padding-top:112px}.flow{grid-template-columns:1fr 1.35fr;align-items:center}.flow img{order:2;height:100%}.three{grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}.three .in{padding:28px}}
-</style>
-<section id="more" class="w">
-<article class="card flow"><img src="img/workflow.jpg" alt="Workflow Manager with a card for each project, its current task and progress">
-<div class="in"><span class="tag">Windows app</span><h3>Workflow Manager</h3><p>The desktop app my team uses to manage development. It turns a rough brief into an organized task list, then runs AI coding work across five or more projects at once.</p><p style="font-size:14px">Shown with sample tasks.</p></div></article>
-<div class="three">
-<article class="card in"><span class="tag">Research, in progress</span><h3>Engagement tactics in mobile games</h3><p>My AP Research study. I'm building a test game in two versions that differ by one design tactic, to measure whether high school students can recognize it.</p></article>
-<article class="card in"><span class="tag">Nonprofit, free</span><h3>Youth in Business</h3><p>I founded this organization to teach younger students practical business skills. We now run free online workshops every week.</p></article>
-<article class="card in"><span class="tag">President</span><h3>Hand4Hand</h3><p>I lead a student group that serves meals to people without homes in Philadelphia, with food donated by local businesses.</p></article>
-</div>
-</section>
-
-<style>
-.rec{padding-block:72px}.rec ul{list-style:none;margin-top:18px;border-top:1px solid var(--line)}
-.rec li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;padding:14px 0;border-bottom:1px solid var(--line)}.rec span{color:var(--dim)}
-#contact{background:var(--blue);color:#fff;text-align:center;padding-block:60px}#contact p{color:#e4ebff;margin:12px auto 22px}#contact .btn{background:#fff;border-color:#fff;overflow-wrap:anywhere}
-footer{font-size:14px;color:var(--dim);padding-block:22px}
-@media(min-width:800px){.rec{padding-block:112px;display:grid;grid-template-columns:1fr 1.6fr;gap:48px}.rec ul{margin-top:0}#contact{padding-block:92px}}
-</style>
-<section class="w rec"><h2>Recognition</h2><ul>
-<li><b>VEX Robotics World Championship</b><span>Innovation Award, 1 of 8 teams</span></li>
-<li><b>DECA International Conference</b><span>Grand Finalist, top 10 of 250</span></li>
-<li><b>VEX State Championship</b><span>Excellence Award, the top award</span></li>
-<li><b>AP Scholar with Distinction</b><span>National Honor Society</span></li>
-</ul></section>
-<section id="contact"><div class="w"><h2>Contact</h2><p>I'm open to internships and project work.</p><a class="btn" href="mailto:andrewlu791@gmail.com">andrewlu791@gmail.com</a></div></section>
-</main>
-<footer class="w">© 2026 Andrew Lu</footer>
+<main><header><div class="w"><b>Andrew Lu</b><a href="#work">Work</a><a href="#about">Awards</a><a href="#contact">Contact</a></div></header><section class="top"><div class="w"><div><h1>Software projects by Andrew Lu</h1><p>I'm a high school junior near Philadelphia, and I want to work in software development. Most of these projects started with a problem I ran into myself. I design them and use AI tools to write and test the code.</p></div><dl class="tech"><div><dt>Languages</dt><dd>JavaScript, Python, Luau, HTML and CSS</dd></div><div><dt>AI tools</dt><dd>Claude Code, custom AI skills</dd></div><div><dt>Platforms</dt><dd>Node.js, Electron, Supabase, Vercel, Roblox Studio</dd></div><div><dt>Workflow</dt><dd>Git, GitHub, automated checks</dd></div></dl></div></section><section class="w" id="work"><h2>Projects</h2><article class="row"><div class="side"><span class="tag">Windows desktop app</span><h3>Workflow Manager</h3><img class="" src="img/workflow.jpg" alt="Workflow Manager showing a card for each project with its current task and progress"><dl class="nums"><div><dt>5+</dt><dd>projects managed at once</dd></div><div><dt>2 evenings</dt><dd>from idea to first version</dd></div></dl></div><dl class="spec"><div><dt>Problem</dt><dd>I usually have five or more projects going at the same time. I was planning in one app and coding in another, and everything stopped when I left my computer or hit my AI usage limit.</dd></div><div><dt>Solution</dt><dd>I designed a desktop app that shows all of my projects on one screen. I write rough notes, and it turns them into a list of tasks and runs them with Claude Code. If something needs my input, it tells me.</dd></div><div><dt>Reasoning</dt><dd>Claude Code already did the coding well, so I built around it instead of replacing it. The app runs on my own computer because I didn't want to pay for a server.</dd></div><div><dt>Outcome</dt><dd>My team uses it for our projects. When a usage limit resets, it starts working again without me. We also sell it now.</dd></div><div><dt>Tech stack</dt><dd>JavaScript, Node.js, Electron, HTML and CSS, Claude Code, Git</dd></div></dl></article><article class="row"><div class="side"><span class="tag">AI product and business</span><h3>Skill Creator</h3><img class="" src="img/store.jpg" alt="Skill Central store with five products and their prices beside the community channels"><dl class="nums"><div><dt>900+</dt><dd>members in the community</dd></div><div><dt>5</dt><dd>paid products in the lineup</dd></div></dl></div><dl class="spec"><div><dt>Problem</dt><dd>AI usually has to guess what good work looks like. I kept getting uneven results and fixing the same mistakes in every new project.</dd></div><div><dt>Solution</dt><dd>I came up with a process for making AI skills, which are files that teach an AI how to do a specific job. I look closely at good examples and write down what makes them work. Then I add scripts and checks, and test the skill on a real project until it's reliable.</dd></div><div><dt>Reasoning</dt><dd>I could have kept writing better prompts, but I would have had to start over each time. I can reuse a skill in any project, and I can share it with other people.</dd></div><div><dt>Outcome</dt><dd>I now use more than 20 skills in my own projects. My partner and I sell the best ones through Skill Central, our online community. I handle a lot of the day-to-day work there, including pricing and customer support.</dd></div><div><dt>Tech stack</dt><dd>Claude skills, Python, JavaScript, Three.js, Luau, Roblox Studio</dd></div></dl></article><article class="row"><div class="side"><span class="tag">Web app, rolling out</span><h3>Practice Testing App</h3><img class="" src="img/app-home.jpg" alt="Student home screen with missed questions to review, a countdown, a streak and an average score"><dl class="nums"><div><dt>500+</dt><dd>students in the rollout</dd></div><div><dt>50</dt><dd>chapter boards surveyed</dd></div></dl></div><dl class="spec"><div><dt>Problem</dt><dd>Students in our school's business competition chapter needed a better way to study for their exams. Our advisors also couldn't easily tell who was prepared.</dd></div><div><dt>Solution</dt><dd>My co-founder and I built a web app where students take full practice exams and get short quizzes on the questions they missed. Advisors have their own page where they can check progress and see which topics are giving people trouble.</dd></div><div><dt>Reasoning</dt><dd>We made it a website so students could use it on their phones without downloading anything. We focused on missed questions because that's where extra studying helps the most.</dd></div><div><dt>Outcome</dt><dd>Our advisors approved it for the whole chapter, which is over 500 students. They also approved a new Director of Testing role for the two of us, and that is being set up now. Before we pitched it, we surveyed 50 other chapter boards.</dd></div><div><dt>Tech stack</dt><dd>JavaScript, HTML and CSS, Supabase, Vercel, Claude</dd></div></dl></article><article class="row"><div class="side"><span class="tag">Multiplayer game, in development</span><h3>Ragdoll Assassin</h3><img class="" src="img/play.jpg" alt="Gameplay: walking toward a gate in the snow, with targets, minimap and weapons on screen"><dl class="nums"><div><dt>4</dt><dd>maps</dd></div><div><dt>~100,000</dt><dd>lines of code</dd></div></dl></div><dl class="spec"><div><dt>Problem</dt><dd>Most stealth games are single-player, and we wanted to make one you could play with friends. That's a lot to build with three people.</dd></div><div><dt>Solution</dt><dd>We broke the game into smaller systems, like how guards see and hear, and worked on them one at a time. Every change goes through automatic checks before it's added to the game.</dd></div><div><dt>Reasoning</dt><dd>We got the main mechanics working on an empty test map before making any real levels. It's much easier to fix a problem there than after a whole map is finished.</dd></div><div><dt>Outcome</dt><dd>The game has four maps and about 100,000 lines of code so far. We're still working on it.</dd></div><div><dt>Tech stack</dt><dd>Luau, Roblox Studio, Rojo, Selene, GitHub, Claude Code</dd></div></dl><div class="maps"><img src="img/palace.jpg" alt="Palace square"><img src="img/vault.jpg" alt="Laser vault"><img src="img/japan.jpg" alt="Snowy village"><img src="img/island.jpg" alt="Island base"></div></article></section><section class="w sec"><h2>Research and leadership</h2><div class="more"><article><span class="tag">Research, in progress</span><h3>Engagement tactics in mobile games</h3><p><b>Problem.</b> Mobile games use a lot of tactics to keep people playing, and I wanted to know if high schoolers can actually recognize them.</p><p><b>Solution.</b> I'm making a test game with two versions. They're the same except for one tactic, and players take a survey afterward.</p><p><b>Outcome.</b> This is for my AP Research paper. I don't have results yet.</p><p><b>Tools.</b> Game development, surveys</p></article><article><span class="tag">Co-founder, nonprofit</span><h3>Youth in Business</h3><p><b>Problem.</b> A lot of kids don't get a chance to learn about business, or they would have to pay for it.</p><p><b>Solution.</b> My partner and I have learned a lot about business from our years in DECA, and we wanted to give back to the community. We host online meetings where we teach kids what we know for free.</p><p><b>Outcome.</b> Our current workshop series started in December 2026 and runs for six weeks.</p><p><b>Tools.</b> Online meetings, Google Forms, email</p></article><article class="story"><div><span class="tag">President</span><h3>Hand4Hand</h3></div><div><p><b>Why it matters to me.</b> My great-uncle was homeless in Taiwan for many years after a serious injury. There was very little help for him there, and a lot of the time he had to eat food that other people had thrown out. People mostly ignored him. My grandmother eventually got him help, but by then he had been on the street for years.</p><p><b>What I do.</b> He's the reason I do this. Hand4Hand is a student group that feeds people without homes in Philadelphia, working with churches in the area. As president, I run the group and ask local businesses to donate food.</p><p><b>Outcome.</b> We usually have 5 to 8 volunteers at each serving. Panera and Parlor Donut Shop have donated food, and we buy some of it ourselves.</p></div></article></div></section><section class="w sec" id="about"><h2>Recognition</h2><ul class="rec"><li><b>VEX Robotics World Championship</b><span>Innovation Award, 1 of 8 teams</span></li><li><b>DECA International Conference</b><span>Grand Finalist, top 10 of 250</span></li><li><b>VEX State Championship</b><span>Excellence Award, the top award</span></li><li><b>AP Scholar with Distinction</b><span>National Honor Society</span></li></ul></section><section class="end" id="contact"><div class="w"><h2>Contact</h2><p>I'm looking for a software development internship. Email is the best way to reach me.</p><a class="btn" href="mailto:andrewlu791@gmail.com">andrewlu791@gmail.com</a></div></section></main>
 </body>
 </html>
